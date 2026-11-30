@@ -88,7 +88,7 @@ These are lab references for Windows PowerShell on the lab VM. They assume the A
 
 ## Next labs
 
-- [ ] Privileged Identity Management with time-limited role activation and approval
+- [x] [Privileged Identity Management: approval-based just-in-time access (Lab 2)](https://github.com/Mosharrafa/Entra-PIM-JIT-Access-Lab)
 - [ ] SAML single sign-on for a test enterprise application
 - [ ] Identity Protection with user-risk and sign-in-risk pilot policies
 - [ ] n8n workflow triggered by creation of a lab AD user
